@@ -1,36 +1,53 @@
-# IVY11 – Markt-Regime-Diagnose Runtime Snapshot
+# IVY11 – Markt-Regime-Diagnose
 
-**Marktdatum Action Layer:** 2026-12-01  
-**BASE-Datenstand:** 2026-10-02  
-**BASE-Freshness:** BASE_REFRESH_REQUIRED  
-**Authority:** DIAGNOSTIC ONLY / keine Portfolio-Cashsteuerung
+Marktdatum: 2026-12-02
 
-## BASE
-- Regime: **NICHT AKTUELL FREIGEBBAR – BASE-Refresh erforderlich (letzter BASE-Stand 2026-10-02)**
-- VP: **62.68**
-- MSP: **31.33**
+BASE: 4/7 – Reifer Bullenmarkt; VP 65.63; MSP 47.86
 
-## Risikoindikatoren
-- MSP Market: **66.74**
-- MSP Credit: **24.32**
-- MSP Volatility: **59.22**
-- Fast Sentinel 65/70: **NO ALERT**
-- CLEAN3F Vote: **0.0%**
-- Sentinel 70/75: **NO STRESS**
-- 200D-Abstand: **0.82%**
-- Drawdown vom ATH: **-5.14%**
-- 5D-Bewegung: **2.82%**
-- 20D-Bewegung: **-2.03%**
+Rekonstruiertes BASE-Modell; historische Echtzeit-Parität nicht bestätigt.
 
-## Risk Pressure
-- aktuell: **55.7/100 – ERHÖHT**
-- letzter Monatsultimo: **44.2/100 (2026-10-02)**
-- Veränderung: **+11.5 Punkte**
-- Formel: **45% BASE VP + 25% MSP Market + 20% MSP Credit + 10% MSP Volatility**
-- Verwendung: **nur diagnostisch; keine Cash-/IVY-Steuerung**
+## FAST
 
-## Boom-&-Bust-Grafik
+- MSP_MARKET: 66.54811077711366
+
+- MSP_VOL: 54.46993246864616
+
+- MSP_CREDIT_CONTROL: 21.982011270047682
+
+- CLEAN3F_VOTE_PCT: 0.0
+
+- CLEAN3F_STRESS: False
+
+- CLEAN3F_R6_R7_COUNT: 0
+
+- FAST_SENTINEL_65_70: NO ALERT
+
+- SENTINEL_70_75: NO STRESS
+
+- EQ_MA200_GAP_PCT: 0.7629948795650154
+
+- EQ_DRAWDOWN_PCT: -5.16372179301039
+
+- EQ_RET_5D_PCT: 3.0919454119012757
+
+- EQ_RET_20D_PCT: -3.644972326393736
+
+- D200: RISK ON
+
+- MODE: NORMAL MODE
+
+- VIX_RAW: 18.38
+
+- BAA10Y_RAW: 1.56
+
+- AAA10Y_RAW: 1.07
+
+- BAA_DATE: 2026-12-01
+
+- AAA_DATE: 2026-12-01
+
+## Risk Pressure: 56.01/100 – ERHÖHT
+
 https://raw.githubusercontent.com/oliverdejong0-sys/IVY11_GRRM_V1_RUNTIME/7d4c4d630f264e24f4288e2f913aefdb78ec5ca0/docs/IVY11_GRRM_V1-Boom_Bust_7_Regime_V6_FINAL.png
 
-## Operating mode
-**FULL BASE REFRESH REQUIRED**
+Nur Diagnose; keine Änderung der IVY-Gewichte.
