@@ -1,6 +1,14 @@
 name: IVY11 GRRM Dynamic Daily Snapshot
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/fast-daily.yml
+      - src/IVY11_GRRM_V1_build_fast_snapshot.py
+      - src/IVY11_GRRM_V1_build_full_risk_snapshot.py
+      - tests/test_dynamic_regime.py
+      - requirements.txt
   schedule:
     - cron: "30 23 * * 1-5"
     - cron: "30 2 * * 2-6"
