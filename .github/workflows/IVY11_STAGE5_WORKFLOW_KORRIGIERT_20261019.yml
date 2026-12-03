@@ -2,9 +2,6 @@ name: IVY11 BASE - Stage 5 Official SPY Gate (READ ONLY)
 
 on:
   workflow_dispatch:
-  schedule:
-    # 05:30 UTC Tue-Sat, after FAST and Stage-4 evidence snapshots.
-    - cron: "30 5 * * 2-6"
 
 permissions:
   contents: read

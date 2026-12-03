@@ -2,9 +2,6 @@ name: IVY11 BASE - Stage 6 Daily REAL Candidate (READ ONLY)
 
 on:
   workflow_dispatch:
-  schedule:
-    # Tue–Sat, after FAST (01:10) and Stage 5 (05:30). Best-effort GitHub schedule.
-    - cron: "0 7 * * 2-6"
 
 permissions:
   contents: read

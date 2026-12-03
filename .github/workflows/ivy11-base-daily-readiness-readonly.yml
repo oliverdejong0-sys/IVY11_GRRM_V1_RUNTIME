@@ -2,9 +2,6 @@ name: IVY11 BASE – Daily Source Evidence (READ ONLY)
 
 on:
   workflow_dispatch:
-  schedule:
-    # 03:30 UTC Tue-Sat, after FAST schedules; previous NY close in UTC.
-    - cron: "30 3 * * 2-6"
 
 permissions:
   contents: read

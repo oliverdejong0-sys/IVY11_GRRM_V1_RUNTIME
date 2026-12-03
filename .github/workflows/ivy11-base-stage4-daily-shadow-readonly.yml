@@ -2,9 +2,6 @@ name: IVY11 BASE - Daily Shadow + Release Bridge (READ ONLY)
 
 on:
   workflow_dispatch:
-  schedule:
-    # Tue–Sat 04:30 UTC, after the established FAST and BASE evidence workflows.
-    - cron: "30 4 * * 2-6"
 
 permissions:
   contents: read
