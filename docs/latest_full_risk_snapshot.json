@@ -2,7 +2,7 @@
   "schema": "IVY11_GRRM_V1_FULL_RISK_V2",
   "runtime_revision": "V7.0_DYNAMIC_DIAGNOSTIC",
   "target_market_date": "2026-12-02",
-  "generated_utc": "2026-12-03T17:20:09+00:00",
+  "generated_utc": "2026-12-03T22:11:03+00:00",
   "authority": "DIAGNOSTIC_ONLY / NO_PORTFOLIO_ACTION",
   "base_policy": {
     "base_data_date": "2026-12-02",
@@ -16,7 +16,7 @@
     "REGIME": 4,
     "REGIME_NAME": "Reifer Bullenmarkt",
     "VP": 65.62641947390252,
-    "MSP": 47.855664818856546,
+    "MSP": 47.76296837256578,
     "SOURCE_NOTE": "RECONSTRUCTED_BASE_V3_CURRENT_VINTAGE_REPLAY",
     "components": {
       "VP_VALUATION": 98.68106146279884,
@@ -24,15 +24,15 @@
       "VP_CREDITCYCLE": 27.45660283021784,
       "N_NFCI": 48.42260475961868,
       "BASE_MSP_VOL": 54.46993246864616,
-      "BASE_MSP_CREDIT": 21.982011270047682,
+      "BASE_MSP_CREDIT": 21.6112254848846,
       "BASE_MSP_MARKET": 66.54811077711366,
-      "MSP_D20": 9.158616124034609
+      "MSP_D20": 9.065919677743835
     }
   },
   "fast_action": {
     "MSP_MARKET": 66.54811077711366,
     "MSP_VOL": 54.46993246864616,
-    "MSP_CREDIT_CONTROL": 21.982011270047682,
+    "MSP_CREDIT_CONTROL": 21.6112254848846,
     "CLEAN3F_VOTE_PCT": 0.0,
     "CLEAN3F_STRESS": false,
     "CLEAN3F_R6_R7_COUNT": 0,
@@ -45,13 +45,13 @@
     "D200": "RISK ON",
     "MODE": "NORMAL MODE",
     "VIX_RAW": 18.38,
-    "BAA10Y_RAW": 1.56,
+    "BAA10Y_RAW": 1.55,
     "AAA10Y_RAW": 1.07,
-    "BAA_DATE": "2026-12-01",
-    "AAA_DATE": "2026-12-01"
+    "BAA_DATE": "2026-12-02",
+    "AAA_DATE": "2026-12-02"
   },
   "risk_pressure": {
-    "score": 56.0123119584087,
+    "score": 55.938154801376086,
     "classification": "ERHÖHT",
     "month_end_reference": {
       "reference_date": "2026-11-30",
@@ -59,7 +59,7 @@
       "classification": "ERHÖHT",
       "vp_source": "RECONSTRUCTED_BASE_V3_CURRENT_VINTAGE_REPLAY"
     },
-    "delta_vs_month_end": -3.2070828383063485,
+    "delta_vs_month_end": -3.2812399953389644,
     "weights": {
       "BASE_VP": 0.45,
       "MSP_MARKET": 0.25,
@@ -95,8 +95,8 @@
     "BAA_source": "FRED BAA10Y",
     "AAA_source": "FRED AAA10Y",
     "VIX_sha256": "a9e00089ba5b15e82f92806c47a6055f7bd6a7d0799472820af825a35514e855",
-    "BAA_sha256": "ed5a8aab7671d61b7c9c3be02dc0e20c71d38dd6543f5ddc2e193e6d1e6af813",
-    "AAA_sha256": "cb67a5b06cdbb93408fc0b506493e8c3197276cdaea66d862b2b4bf79710f805",
+    "BAA_sha256": "aee64fcf3765099bb50635e938f5867e416428bc3523a445063cb538029d8976",
+    "AAA_sha256": "6cb0fee62510f2d2c8acb8459ff091b8ade43b50adfbc22b07733572bcdf9002",
     "BASE_macro": [
       {
         "series": "NFCI",
@@ -112,11 +112,11 @@
         "series": "T10Y3M",
         "provider": "FRED_OFFICIAL_API",
         "frequency_policy": "DAILY",
-        "rows": 11231,
+        "rows": 11232,
         "first": "1982-01-04",
-        "last": "2026-12-02",
-        "raw_sha256": "c2a29f88d50ae8d290d398b606401a392affcbd1ff5bdf792df6c8b8b39145b4",
-        "full_history_count": 11718
+        "last": "2026-12-03",
+        "raw_sha256": "d81c93d44c356bb5327e43afecd42c2efbea11101ee56fdcc7b0158d9c7569dc",
+        "full_history_count": 11719
       },
       {
         "series": "SAHMREALTIME",

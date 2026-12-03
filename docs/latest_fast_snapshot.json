@@ -1,6 +1,6 @@
 {
   "schema": "IVY11_GRRM_V1_FAST_DAILY_V1",
-  "generated_utc": "2026-12-03T17:20:04+00:00",
+  "generated_utc": "2026-12-03T22:10:58+00:00",
   "target_market_date": "2026-12-02",
   "frozen_anchor_date": "2026-10-02",
   "action_authority": "SHADOW / NO_AUTOMATIC_REAL_CASH_ACTION",
@@ -8,7 +8,7 @@
   "values": {
     "MSP_MARKET": 66.54811077711366,
     "MSP_VOL": 54.46993246864616,
-    "MSP_CREDIT_CONTROL": 21.982011270047682,
+    "MSP_CREDIT_CONTROL": 21.6112254848846,
     "CLEAN3F_VOTE_PCT": 0.0,
     "CLEAN3F_STRESS": false,
     "CLEAN3F_R6_R7_COUNT": 0,
@@ -21,10 +21,10 @@
     "D200": "RISK ON",
     "MODE": "NORMAL MODE",
     "VIX_RAW": 18.38,
-    "BAA10Y_RAW": 1.56,
+    "BAA10Y_RAW": 1.55,
     "AAA10Y_RAW": 1.07,
-    "BAA_DATE": "2026-12-01",
-    "AAA_DATE": "2026-12-01"
+    "BAA_DATE": "2026-12-02",
+    "AAA_DATE": "2026-12-02"
   },
   "clean3f_vs_sentinel_70_75": "ÜBEREINSTIMMUNG",
   "source_checks": {
@@ -47,8 +47,8 @@
     "BAA_source": "FRED BAA10Y",
     "AAA_source": "FRED AAA10Y",
     "VIX_sha256": "a9e00089ba5b15e82f92806c47a6055f7bd6a7d0799472820af825a35514e855",
-    "BAA_sha256": "ed5a8aab7671d61b7c9c3be02dc0e20c71d38dd6543f5ddc2e193e6d1e6af813",
-    "AAA_sha256": "cb67a5b06cdbb93408fc0b506493e8c3197276cdaea66d862b2b4bf79710f805"
+    "BAA_sha256": "aee64fcf3765099bb50635e938f5867e416428bc3523a445063cb538029d8976",
+    "AAA_sha256": "6cb0fee62510f2d2c8acb8459ff091b8ade43b50adfbc22b07733572bcdf9002"
   },
   "replay_days_after_anchor": 42
 }

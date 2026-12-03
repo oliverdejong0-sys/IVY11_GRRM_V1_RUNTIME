@@ -2,7 +2,7 @@
 
 Marktdatum: 2026-12-02
 
-BASE: 4/7 – Reifer Bullenmarkt; VP 65.63; MSP 47.86
+BASE: 4/7 – Reifer Bullenmarkt; VP 65.63; MSP 47.76
 
 Rekonstruiertes BASE-Modell; historische Echtzeit-Parität nicht bestätigt.
 
@@ -12,7 +12,7 @@ Rekonstruiertes BASE-Modell; historische Echtzeit-Parität nicht bestätigt.
 
 - MSP_VOL: 54.46993246864616
 
-- MSP_CREDIT_CONTROL: 21.982011270047682
+- MSP_CREDIT_CONTROL: 21.6112254848846
 
 - CLEAN3F_VOTE_PCT: 0.0
 
@@ -38,15 +38,15 @@ Rekonstruiertes BASE-Modell; historische Echtzeit-Parität nicht bestätigt.
 
 - VIX_RAW: 18.38
 
-- BAA10Y_RAW: 1.56
+- BAA10Y_RAW: 1.55
 
 - AAA10Y_RAW: 1.07
 
-- BAA_DATE: 2026-12-01
+- BAA_DATE: 2026-12-02
 
-- AAA_DATE: 2026-12-01
+- AAA_DATE: 2026-12-02
 
-## Risk Pressure: 56.01/100 – ERHÖHT
+## Risk Pressure: 55.94/100 – ERHÖHT
 
 https://raw.githubusercontent.com/oliverdejong0-sys/IVY11_GRRM_V1_RUNTIME/7d4c4d630f264e24f4288e2f913aefdb78ec5ca0/docs/IVY11_GRRM_V1-Boom_Bust_7_Regime_V6_FINAL.png
 
