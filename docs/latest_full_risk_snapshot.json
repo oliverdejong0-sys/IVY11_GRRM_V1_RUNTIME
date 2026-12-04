@@ -2,7 +2,7 @@
   "schema": "IVY11_GRRM_V1_FULL_RISK_V2",
   "runtime_revision": "V7.0_DYNAMIC_DIAGNOSTIC",
   "target_market_date": "2026-12-03",
-  "generated_utc": "2026-12-04T11:35:30+00:00",
+  "generated_utc": "2026-12-04T13:43:16+00:00",
   "authority": "DIAGNOSTIC_ONLY / NO_PORTFOLIO_ACTION",
   "base_policy": {
     "base_data_date": "2026-12-03",
@@ -115,7 +115,7 @@
         "rows": 11232,
         "first": "1982-01-04",
         "last": "2026-12-03",
-        "raw_sha256": "c2492e8527c46c119c74761b41def5692bd49408a3065a1ee85a85e19b6f281c",
+        "raw_sha256": "d81c93d44c356bb5327e43afecd42c2efbea11101ee56fdcc7b0158d9c7569dc",
         "full_history_count": 11719
       },
       {
@@ -125,7 +125,7 @@
         "rows": 802,
         "first": "1959-12-01",
         "last": "2026-10-01",
-        "raw_sha256": "180e6d1190f788d78b826a8736a99e5fca05505ab6786b16d73958bbafc0d361",
+        "raw_sha256": "cdaf38b8d5a32bce29cbaef037f82e40e83b9e1f72a4e9eb7ebe72faa4db9af7",
         "full_history_count": 803
       },
       {
