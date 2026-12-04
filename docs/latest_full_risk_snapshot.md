@@ -1,16 +1,16 @@
 # IVY11 – Markt-Regime-Diagnose
 
-Marktdatum: 2026-12-02
+Marktdatum: 2026-12-03
 
-BASE: 4/7 – Reifer Bullenmarkt; VP 65.63; MSP 47.76
+BASE: 4/7 – Reifer Bullenmarkt; VP 65.63; MSP 47.52
 
 Rekonstruiertes BASE-Modell; historische Echtzeit-Parität nicht bestätigt.
 
 ## FAST
 
-- MSP_MARKET: 66.54811077711366
+- MSP_MARKET: 65.13600558885742
 
-- MSP_VOL: 54.46993246864616
+- MSP_VOL: 54.89281886387996
 
 - MSP_CREDIT_CONTROL: 21.6112254848846
 
@@ -24,19 +24,19 @@ Rekonstruiertes BASE-Modell; historische Echtzeit-Parität nicht bestätigt.
 
 - SENTINEL_70_75: NO STRESS
 
-- EQ_MA200_GAP_PCT: 0.7629948795650154
+- EQ_MA200_GAP_PCT: 0.7686918272533205
 
-- EQ_DRAWDOWN_PCT: -5.16372179301039
+- EQ_DRAWDOWN_PCT: -5.122647294147875
 
-- EQ_RET_5D_PCT: 3.0919454119012757
+- EQ_RET_5D_PCT: 3.1365955191662964
 
-- EQ_RET_20D_PCT: -3.644972326393736
+- EQ_RET_20D_PCT: 0.8431095055636106
 
 - D200: RISK ON
 
 - MODE: NORMAL MODE
 
-- VIX_RAW: 18.38
+- VIX_RAW: 18.46
 
 - BAA10Y_RAW: 1.55
 
@@ -46,7 +46,7 @@ Rekonstruiertes BASE-Modell; historische Echtzeit-Parität nicht bestätigt.
 
 - AAA_DATE: 2026-12-02
 
-## Risk Pressure: 55.94/100 – ERHÖHT
+## Risk Pressure: 55.63/100 – ERHÖHT
 
 https://raw.githubusercontent.com/oliverdejong0-sys/IVY11_GRRM_V1_RUNTIME/7d4c4d630f264e24f4288e2f913aefdb78ec5ca0/docs/IVY11_GRRM_V1-Boom_Bust_7_Regime_V6_FINAL.png
 

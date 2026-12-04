@@ -1,23 +1,23 @@
 # IVY11 – FAST DAILY Runtime Snapshot
 
-**Datenstand:** 2026-12-02  
-**Erzeugt:** 2026-12-03T22:10:58+00:00  
+**Datenstand:** 2026-12-03  
+**Erzeugt:** 2026-12-04T11:35:28+00:00  
 **Modus:** 🟢 **NORMAL MODE**  
 **Action Authority:** SHADOW / keine automatische reale Cashaktion
 
 | Indikator | Wert |
 |---|---:|
-| MSP Market | 66.55 |
-| MSP Volatility | 54.47 |
+| MSP Market | 65.14 |
+| MSP Volatility | 54.89 |
 | Fast Sentinel 65/70 | NO ALERT |
 | MSP Credit | 21.61 |
 | CLEAN3F Vote | 0.0% |
 | CLEAN3F | NO STRESS |
 | Sentinel 70/75 | NO STRESS |
-| 200D-Abstand | 0.76% |
-| Drawdown vom ATH | -5.16% |
-| 5D-Bewegung | 3.09% |
-| 20D-Bewegung | -3.64% |
+| 200D-Abstand | 0.77% |
+| Drawdown vom ATH | -5.12% |
+| 5D-Bewegung | 3.14% |
+| 20D-Bewegung | 0.84% |
 | 200D | RISK ON |
 | CLEAN3F vs. 70/75 | ÜBEREINSTIMMUNG |
 
