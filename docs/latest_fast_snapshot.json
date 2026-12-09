@@ -1,6 +1,6 @@
 {
   "schema": "IVY11_GRRM_V1_FAST_DAILY_V1",
-  "generated_utc": "2026-12-09T07:46:07+00:00",
+  "generated_utc": "2026-12-09T15:09:37+00:00",
   "target_market_date": "2026-12-08",
   "frozen_anchor_date": "2026-10-02",
   "action_authority": "SHADOW / NO_AUTOMATIC_REAL_CASH_ACTION",
@@ -47,8 +47,8 @@
     "BAA_source": "FRED BAA10Y",
     "AAA_source": "FRED AAA10Y",
     "VIX_sha256": "9964b6b479d512a4d149fa96962e0f1f23b30bafe40833e965afe89c6c7737c7",
-    "BAA_sha256": "6dc2eda8dc633998464232a8852c450076fc13fa3341c851f3518432b83bffc9",
-    "AAA_sha256": "e344ed71bf34fd1c0861745f3036cf4e93de1f5274cef516d8be3377caddfae3"
+    "BAA_sha256": "357190f1a1dc6bcea3b1b09d137ea073c591cc792feb00fde0c4ac274cd3708d",
+    "AAA_sha256": "01f1593a15aa193efb7e3f3e5c7043678ff6d0e06a006e0e0761671fbeffa641"
   },
   "replay_days_after_anchor": 46
 }
