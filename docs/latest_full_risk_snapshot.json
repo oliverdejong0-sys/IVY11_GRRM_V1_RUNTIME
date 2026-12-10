@@ -1,11 +1,11 @@
 {
   "schema": "IVY11_GRRM_V1_FULL_RISK_V2",
   "runtime_revision": "V7.0_DYNAMIC_DIAGNOSTIC",
-  "target_market_date": "2026-12-08",
-  "generated_utc": "2026-12-09T15:09:41+00:00",
+  "target_market_date": "2026-12-09",
+  "generated_utc": "2026-12-10T11:22:49+00:00",
   "authority": "DIAGNOSTIC_ONLY / NO_PORTFOLIO_ACTION",
   "base_policy": {
-    "base_data_date": "2026-12-08",
+    "base_data_date": "2026-12-09",
     "base_staleness_calendar_days": 0,
     "status": "CURRENT",
     "base_valid_for_management": false,
@@ -15,43 +15,43 @@
   "base": {
     "REGIME": 4,
     "REGIME_NAME": "Reifer Bullenmarkt",
-    "VP": 68.05939809404391,
-    "MSP": 54.1672082426181,
+    "VP": 68.98052455471019,
+    "MSP": 52.22367248910082,
     "SOURCE_NOTE": "RECONSTRUCTED_BASE_V3_CURRENT_VINTAGE_REPLAY",
     "components": {
-      "VP_VALUATION": 98.62071685907381,
-      "VP_CURVE": 72.98669169083774,
-      "VP_CREDITCYCLE": 32.5707857322202,
-      "N_NFCI": 48.43675008570449,
-      "BASE_MSP_VOL": 71.62220079288547,
-      "BASE_MSP_CREDIT": 22.974436741767764,
-      "BASE_MSP_MARKET": 73.63544535011471,
-      "MSP_D20": 8.54748677386015
+      "VP_VALUATION": 98.62075312927317,
+      "VP_CURVE": 75.74426341380193,
+      "VP_CREDITCYCLE": 32.576557121055444,
+      "N_NFCI": 47.10338680926916,
+      "BASE_MSP_VOL": 66.52560531390615,
+      "BASE_MSP_CREDIT": 21.62352431495722,
+      "BASE_MSP_MARKET": 73.64217351827074,
+      "MSP_D20": 10.396187940888083
     }
   },
   "fast_action": {
-    "MSP_MARKET": 73.63544535011471,
-    "MSP_VOL": 71.62220079288547,
-    "MSP_CREDIT_CONTROL": 22.974436741767764,
+    "MSP_MARKET": 73.64217351827074,
+    "MSP_VOL": 66.52560531390615,
+    "MSP_CREDIT_CONTROL": 21.62352431495722,
     "CLEAN3F_VOTE_PCT": 0.0,
     "CLEAN3F_STRESS": false,
     "CLEAN3F_R6_R7_COUNT": 0,
-    "FAST_SENTINEL_65_70": "ALERT",
+    "FAST_SENTINEL_65_70": "NO ALERT",
     "SENTINEL_70_75": "NO STRESS",
-    "EQ_MA200_GAP_PCT": -1.3436310912439575,
-    "EQ_DRAWDOWN_PCT": -7.0248674244753895,
-    "EQ_RET_5D_PCT": -1.987687258513482,
-    "EQ_RET_20D_PCT": -3.408363310896856,
+    "EQ_MA200_GAP_PCT": -1.320704537372419,
+    "EQ_DRAWDOWN_PCT": -6.974807144534223,
+    "EQ_RET_5D_PCT": -1.9096967803512443,
+    "EQ_RET_20D_PCT": -4.614311166113616,
     "D200": "RISK OFF",
-    "MODE": "ALERT MODE",
-    "VIX_RAW": 21.83,
-    "BAA10Y_RAW": 1.56,
-    "AAA10Y_RAW": 1.09,
-    "BAA_DATE": "2026-12-07",
-    "AAA_DATE": "2026-12-07"
+    "MODE": "NORMAL MODE",
+    "VIX_RAW": 20.73,
+    "BAA10Y_RAW": 1.55,
+    "AAA10Y_RAW": 1.07,
+    "BAA_DATE": "2026-12-08",
+    "AAA_DATE": "2026-12-08"
   },
   "risk_pressure": {
-    "score": 60.792697907490535,
+    "score": 60.42904482356933,
     "classification": "HOCH",
     "month_end_reference": {
       "reference_date": "2026-11-30",
@@ -59,7 +59,7 @@
       "classification": "ERHÖHT",
       "vp_source": "RECONSTRUCTED_BASE_V3_CURRENT_VINTAGE_REPLAY"
     },
-    "delta_vs_month_end": 0.8480602997683562,
+    "delta_vs_month_end": 0.4844072158471491,
     "weights": {
       "BASE_VP": 0.45,
       "MSP_MARKET": 0.25,
@@ -73,7 +73,7 @@
   "assets": {
     "boom_bust_image_url": "https://raw.githubusercontent.com/oliverdejong0-sys/IVY11_GRRM_V1_RUNTIME/7d4c4d630f264e24f4288e2f913aefdb78ec5ca0/docs/IVY11_GRRM_V1-Boom_Bust_7_Regime_V6_FINAL.png"
   },
-  "operating_mode": "ALERT MODE",
+  "operating_mode": "NORMAL MODE",
   "clean3f_vs_sentinel_70_75": "ÜBEREINSTIMMUNG",
   "source_checks": {
     "SPY_return_overlap": {
@@ -94,29 +94,29 @@
     "VIX_url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
     "BAA_source": "FRED BAA10Y",
     "AAA_source": "FRED AAA10Y",
-    "VIX_sha256": "9964b6b479d512a4d149fa96962e0f1f23b30bafe40833e965afe89c6c7737c7",
-    "BAA_sha256": "357190f1a1dc6bcea3b1b09d137ea073c591cc792feb00fde0c4ac274cd3708d",
-    "AAA_sha256": "01f1593a15aa193efb7e3f3e5c7043678ff6d0e06a006e0e0761671fbeffa641",
+    "VIX_sha256": "463b7ccff0ecf898643dcf373bdeb6322a317b1f4411c43e4ac72e964af9c501",
+    "BAA_sha256": "38a5345b739d12ebbeffa18e9eef6e75f3f17ff3a8b879b72b1d0a53062c9a58",
+    "AAA_sha256": "f021aa4b066985c0524b24d1a122ae61062dfa0f23c3c757d2756af99204ab96",
     "BASE_macro": [
       {
         "series": "NFCI",
         "provider": "FRED_OFFICIAL_API",
         "frequency_policy": "DAILY",
-        "rows": 2917,
+        "rows": 2918,
         "first": "1971-01-08",
-        "last": "2026-11-27",
-        "raw_sha256": "2e2713c71fbdfb113b3912db599fc9066b539b95226758bff78831c700268e26",
-        "full_history_count": 2917
+        "last": "2026-12-04",
+        "raw_sha256": "a440ddb1b8b3d126f412f890e5752d429e7bda3c52d58b841316fdc2f48d24dd",
+        "full_history_count": 2918
       },
       {
         "series": "T10Y3M",
         "provider": "FRED_OFFICIAL_API",
         "frequency_policy": "DAILY",
-        "rows": 11235,
+        "rows": 11236,
         "first": "1982-01-04",
-        "last": "2026-12-08",
-        "raw_sha256": "9e04e6361dbb73723bd59cbf7ee736d355d48e854c21e9090deb9b3083d9fa7e",
-        "full_history_count": 11722
+        "last": "2026-12-09",
+        "raw_sha256": "bac3a4a8d94095853d48e16a8851ba105d262341e03ce4e2a8ef93618b2ed0b8",
+        "full_history_count": 11723
       },
       {
         "series": "SAHMREALTIME",
@@ -146,34 +146,34 @@
     ],
     "BASE_source_dates": {
       "NFCI": {
-        "observation_date": "2026-11-27",
-        "eligible_date": "2026-12-02",
-        "age_days": 11
+        "observation_date": "2026-12-04",
+        "eligible_date": "2026-12-09",
+        "age_days": 5
       },
       "T10Y3M": {
-        "observation_date": "2026-12-08",
-        "eligible_date": "2026-12-08",
+        "observation_date": "2026-12-09",
+        "eligible_date": "2026-12-09",
         "age_days": 0
       },
       "SAHM": {
         "observation_date": "2026-11-01",
         "eligible_date": "2026-12-06",
-        "age_days": 37
+        "age_days": 38
       },
       "CAPE": {
         "observation_date": "2026-10-31",
         "eligible_date": "2026-12-05",
-        "age_days": 38
+        "age_days": 39
       },
       "CREDIT_GAP": {
         "observation_date": "2026-06-30",
         "eligible_date": "2026-10-28",
-        "age_days": 161
+        "age_days": 162
       },
       "DSR": {
         "observation_date": "2026-06-30",
         "eligible_date": "2026-10-28",
-        "age_days": 161
+        "age_days": 162
       }
     },
     "BASE_VIX": "Cboe daily actual observations; native percentile since 1990",
