@@ -1,3 +1,53 @@
-# IVY11 Markt-Regime – DATA_BLOCKED
+# IVY11 – Markt-Regime-Diagnose
 
-RuntimeError: Official FRED API SAHMREALTIME failed (HTTPError); no fallback or synthetic values permitted
+Marktdatum: 2026-12-10
+
+BASE: 4/7 – Reifer Bullenmarkt; VP 68.62; MSP 59.25
+
+Rekonstruiertes BASE-Modell; historische Echtzeit-Parität nicht bestätigt.
+
+## FAST
+
+- MSP_MARKET: 79.66036827676831
+
+- MSP_VOL: 85.95072308516336
+
+- MSP_CREDIT_CONTROL: 24.312324019926358
+
+- CLEAN3F_VOTE_PCT: 33.33333333333333
+
+- CLEAN3F_STRESS: True
+
+- CLEAN3F_R6_R7_COUNT: 81
+
+- FAST_SENTINEL_65_70: ALERT
+
+- SENTINEL_70_75: STRESS
+
+- EQ_MA200_GAP_PCT: -4.231936245419055
+
+- EQ_DRAWDOWN_PCT: -9.702348156163954
+
+- EQ_RET_5D_PCT: -4.826969483660148
+
+- EQ_RET_20D_PCT: -7.082099992470569
+
+- D200: RISK OFF
+
+- MODE: DAILY STRESS WATCH
+
+- VIX_RAW: 26.23
+
+- BAA10Y_RAW: 1.57
+
+- AAA10Y_RAW: 1.11
+
+- BAA_DATE: 2026-12-09
+
+- AAA_DATE: 2026-12-09
+
+## Risk Pressure: 64.25/100 – HOCH
+
+https://raw.githubusercontent.com/oliverdejong0-sys/IVY11_GRRM_V1_RUNTIME/7d4c4d630f264e24f4288e2f913aefdb78ec5ca0/docs/IVY11_GRRM_V1-Boom_Bust_7_Regime_V6_FINAL.png
+
+Nur Diagnose; keine Änderung der IVY-Gewichte.
