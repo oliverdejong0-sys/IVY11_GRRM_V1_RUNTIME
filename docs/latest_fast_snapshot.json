@@ -1,30 +1,30 @@
 {
   "schema": "IVY11_GRRM_V1_FAST_DAILY_V1",
-  "generated_utc": "2026-12-15T21:54:44+00:00",
-  "target_market_date": "2026-12-14",
+  "generated_utc": "2026-12-16T13:37:23+00:00",
+  "target_market_date": "2026-12-15",
   "frozen_anchor_date": "2026-10-02",
   "action_authority": "SHADOW / NO_AUTOMATIC_REAL_CASH_ACTION",
   "research_status": "CLEAN3F_vs_SENTINEL_70_75_PARALLEL_PROSPECTIVE",
   "values": {
-    "MSP_MARKET": 81.63386501412198,
-    "MSP_VOL": 81.56260040698297,
-    "MSP_CREDIT_CONTROL": 25.69835426591598,
+    "MSP_MARKET": 83.33045398002899,
+    "MSP_VOL": 83.7063611051617,
+    "MSP_CREDIT_CONTROL": 26.366785752950094,
     "CLEAN3F_VOTE_PCT": 33.33333333333333,
     "CLEAN3F_STRESS": true,
     "CLEAN3F_R6_R7_COUNT": 81,
     "FAST_SENTINEL_65_70": "ALERT",
     "SENTINEL_70_75": "STRESS",
-    "EQ_MA200_GAP_PCT": -5.0986478844190275,
-    "EQ_DRAWDOWN_PCT": -10.481463164055693,
-    "EQ_RET_5D_PCT": -3.2878527735304086,
-    "EQ_RET_20D_PCT": -5.746336756509606,
+    "EQ_MA200_GAP_PCT": -6.314857400238283,
+    "EQ_DRAWDOWN_PCT": -11.618685442118071,
+    "EQ_RET_5D_PCT": -4.940910424527845,
+    "EQ_RET_20D_PCT": -5.989568424848146,
     "D200": "RISK OFF",
     "MODE": "DAILY STRESS WATCH",
-    "VIX_RAW": 24.61,
-    "BAA10Y_RAW": 1.6,
+    "VIX_RAW": 25.4,
+    "BAA10Y_RAW": 1.62,
     "AAA10Y_RAW": 1.12,
-    "BAA_DATE": "2026-12-11",
-    "AAA_DATE": "2026-12-11"
+    "BAA_DATE": "2026-12-14",
+    "AAA_DATE": "2026-12-14"
   },
   "clean3f_vs_sentinel_70_75": "ÜBEREINSTIMMUNG",
   "source_checks": {
@@ -46,9 +46,9 @@
     "VIX_url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
     "BAA_source": "FRED BAA10Y",
     "AAA_source": "FRED AAA10Y",
-    "VIX_sha256": "ef29b9d4ead0c64ba0455f533ae6e57c2a49115a3c2698030f9c385465cee487",
-    "BAA_sha256": "13d77e3b24616315fb06b7fcef976d1d7f7cfddb335e5a795fbf611c8b3950b2",
-    "AAA_sha256": "a21ab4b7800d33ddf0ebc81688a5b4524036c12070ca22c9f217b0cf92e0a057"
+    "VIX_sha256": "b562a62eac4b495fc226e14267767f17cf675e7d1c7a8937ad5eb7ca66760930",
+    "BAA_sha256": "4f923d5e967844fc61aa4bfd23e9267b12e42c83e567976b878a354f87724846",
+    "AAA_sha256": "61296d436016d2d78d30e8168e308e987c9799bcbcda65384b2c27b23137c7e2"
   },
-  "replay_days_after_anchor": 50
+  "replay_days_after_anchor": 51
 }

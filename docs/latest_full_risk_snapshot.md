@@ -1,3 +1,53 @@
-# IVY11 Markt-Regime – DATA_BLOCKED
+# IVY11 – Markt-Regime-Diagnose
 
-RuntimeError: Cannot form complete replay path to target
+Marktdatum: 2026-12-15
+
+BASE: 4/7 – Reifer Bullenmarkt; VP 69.91; MSP 59.93
+
+Rekonstruiertes BASE-Modell; historische Echtzeit-Parität nicht bestätigt.
+
+## FAST
+
+- MSP_MARKET: 83.33045398002899
+
+- MSP_VOL: 83.7063611051617
+
+- MSP_CREDIT_CONTROL: 26.366785752950094
+
+- CLEAN3F_VOTE_PCT: 33.33333333333333
+
+- CLEAN3F_STRESS: True
+
+- CLEAN3F_R6_R7_COUNT: 81
+
+- FAST_SENTINEL_65_70: ALERT
+
+- SENTINEL_70_75: STRESS
+
+- EQ_MA200_GAP_PCT: -6.314857400238283
+
+- EQ_DRAWDOWN_PCT: -11.618685442118071
+
+- EQ_RET_5D_PCT: -4.940910424527845
+
+- EQ_RET_20D_PCT: -5.989568424848146
+
+- D200: RISK OFF
+
+- MODE: DAILY STRESS WATCH
+
+- VIX_RAW: 25.4
+
+- BAA10Y_RAW: 1.62
+
+- AAA10Y_RAW: 1.12
+
+- BAA_DATE: 2026-12-14
+
+- AAA_DATE: 2026-12-14
+
+## Risk Pressure: 65.93/100 – HOCH
+
+https://raw.githubusercontent.com/oliverdejong0-sys/IVY11_GRRM_V1_RUNTIME/7d4c4d630f264e24f4288e2f913aefdb78ec5ca0/docs/IVY11_GRRM_V1-Boom_Bust_7_Regime_V6_FINAL.png
+
+Nur Diagnose; keine Änderung der IVY-Gewichte.
