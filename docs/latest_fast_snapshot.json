@@ -1,36 +1,36 @@
 {
   "schema": "IVY11_GRRM_V1_FAST_DAILY_V1",
-  "generated_utc": "2026-12-18T08:32:22+00:00",
-  "target_market_date": "2026-12-17",
+  "generated_utc": "2026-12-19T08:12:50+00:00",
+  "target_market_date": "2026-12-18",
   "frozen_anchor_date": "2026-10-02",
   "action_authority": "SHADOW / NO_AUTOMATIC_REAL_CASH_ACTION",
   "research_status": "CLEAN3F_vs_SENTINEL_70_75_PARALLEL_PROSPECTIVE",
   "values": {
-    "MSP_MARKET": 74.69873055436604,
-    "MSP_VOL": 64.74839400428266,
-    "MSP_CREDIT_CONTROL": 28.98040913518779,
+    "MSP_MARKET": 70.56063634720557,
+    "MSP_VOL": 48.87592334867787,
+    "MSP_CREDIT_CONTROL": 23.544372294372295,
     "CLEAN3F_VOTE_PCT": 0.0,
     "CLEAN3F_STRESS": false,
     "CLEAN3F_R6_R7_COUNT": 0,
     "FAST_SENTINEL_65_70": "NO ALERT",
     "SENTINEL_70_75": "NO STRESS",
-    "EQ_MA200_GAP_PCT": -2.2109948579114747,
-    "EQ_DRAWDOWN_PCT": -7.694876091406167,
-    "EQ_RET_5D_PCT": 2.223171947183733,
-    "EQ_RET_20D_PCT": 0.4567895782131126,
+    "EQ_MA200_GAP_PCT": -0.8156385928617005,
+    "EQ_DRAWDOWN_PCT": -6.331555206934148,
+    "EQ_RET_5D_PCT": 3.469715319234301,
+    "EQ_RET_20D_PCT": 5.791674282357762,
     "D200": "RISK OFF",
     "MODE": "NORMAL MODE",
-    "VIX_RAW": 20.38,
-    "BAA10Y_RAW": 1.65,
-    "AAA10Y_RAW": 1.15,
-    "BAA_DATE": "2026-12-16",
-    "AAA_DATE": "2026-12-16"
+    "VIX_RAW": 17.39,
+    "BAA10Y_RAW": 1.59,
+    "AAA10Y_RAW": 1.08,
+    "BAA_DATE": "2026-12-17",
+    "AAA_DATE": "2026-12-17"
   },
   "clean3f_vs_sentinel_70_75": "ÜBEREINSTIMMUNG",
   "source_checks": {
     "SPY_return_overlap": {
       "pairs": 12,
-      "max_abs_return_diff": 0.0,
+      "max_abs_return_diff": 4.8371122551849055e-08,
       "tolerance": 0.0005
     },
     "VIX_source": "Cboe VIX Index daily history (official)",
@@ -46,9 +46,9 @@
     "VIX_url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
     "BAA_source": "FRED BAA10Y",
     "AAA_source": "FRED AAA10Y",
-    "VIX_sha256": "b26d29df34e815becf4af0c5f76b59673a90dbffe0f8c8f0afb148dd0cbfc482",
-    "BAA_sha256": "c4e6baaef4573f3da3a8777ba34992f2b0b66b24531589d3380cfd8b9a322d7b",
-    "AAA_sha256": "c7a8cee67905c0a3a57fd4d7169d849dcb2d8510a29f13b4a69cfc7790779bb6"
+    "VIX_sha256": "f54fe722794a70702b1bce883bdf1abf827fb88d4123acf2cf8f7ed06408f586",
+    "BAA_sha256": "f89b37a82f276a71d51de9b8d192dbfdf8b3b1b796dbc4b661d6e585b582b2ea",
+    "AAA_sha256": "ba144ebf6581ea382782cb4275cb6f589a8e02401ddaf2183ac91983d9457894"
   },
-  "replay_days_after_anchor": 53
+  "replay_days_after_anchor": 54
 }
