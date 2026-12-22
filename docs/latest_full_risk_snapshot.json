@@ -2,7 +2,7 @@
   "schema": "IVY11_GRRM_V1_FULL_RISK_V2",
   "runtime_revision": "V7.0_DYNAMIC_DIAGNOSTIC",
   "target_market_date": "2026-12-21",
-  "generated_utc": "2026-12-22T03:59:47+00:00",
+  "generated_utc": "2026-12-22T09:16:43+00:00",
   "authority": "DIAGNOSTIC_ONLY / NO_PORTFOLIO_ACTION",
   "base_policy": {
     "base_data_date": "2026-12-21",
@@ -95,8 +95,8 @@
     "BAA_source": "FRED BAA10Y",
     "AAA_source": "FRED AAA10Y",
     "VIX_sha256": "22b5c71763c0b6041999d890933e04fa9b3765d39f158c2f6a7bcf3ade7d47ad",
-    "BAA_sha256": "fd0f0c1147fbeb2da9dcc5079da73362901866b5a07bda2549871ce7b98f8c58",
-    "AAA_sha256": "8113d9cc0e67cfad44a810eb10e95d746146094a267708a82dabd7a539b258a9",
+    "BAA_sha256": "3ccd561252c03cbc0f4aca8ffc8e337ac953e7bc2802a6bd9c2ae9e0e67f78d1",
+    "AAA_sha256": "b8f2fa079bdc7ff4655f03554603b88ded26a4bb559c2dd55a3570e060e72a5d",
     "BASE_macro": [
       {
         "series": "NFCI",
@@ -125,7 +125,7 @@
         "rows": 803,
         "first": "1959-12-01",
         "last": "2026-11-01",
-        "raw_sha256": "2d0314de3ec5c32f19bf13d9d49f32818134db469e1cce618eaa0af78e34ecdf",
+        "raw_sha256": "6c8f7ababf5fa9cd3cd1c5887bbe19d682bbacf68b261f0fad7fdce8b9046886",
         "full_history_count": 804
       },
       {
