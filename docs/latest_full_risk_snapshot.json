@@ -1,182 +1,21 @@
 {
   "schema": "IVY11_GRRM_V1_FULL_RISK_V2",
   "runtime_revision": "V7.0_DYNAMIC_DIAGNOSTIC",
-  "target_market_date": "2026-12-21",
-  "generated_utc": "2026-12-22T09:16:43+00:00",
+  "generated_utc": "2026-12-23T03:27:25+00:00",
   "authority": "DIAGNOSTIC_ONLY / NO_PORTFOLIO_ACTION",
+  "target_market_date": "2026-12-22",
   "base_policy": {
-    "base_data_date": "2026-12-21",
-    "base_staleness_calendar_days": 0,
-    "status": "CURRENT",
-    "base_valid_for_management": false,
-    "diagnostic_model": "RECONSTRUCTED_BASE_V3_CURRENT_VINTAGE_REPLAY",
-    "original_online_parity": "NOT_VERIFIED"
+    "base_data_date": null,
+    "base_staleness_calendar_days": null,
+    "status": "DATA_BLOCKED",
+    "base_valid_for_management": false
   },
-  "base": {
-    "REGIME": 4,
-    "REGIME_NAME": "Reifer Bullenmarkt",
-    "VP": 68.6207533696327,
-    "MSP": 46.024883117574255,
-    "SOURCE_NOTE": "RECONSTRUCTED_BASE_V3_CURRENT_VINTAGE_REPLAY",
-    "components": {
-      "VP_VALUATION": 98.62104322221053,
-      "VP_CURVE": 74.6185320944506,
-      "VP_CREDITCYCLE": 32.62268479223696,
-      "N_NFCI": 45.96752089899959,
-      "BASE_MSP_VOL": 46.397987582958685,
-      "BASE_MSP_CREDIT": 23.29293366518775,
-      "BASE_MSP_MARKET": 68.44109032315102,
-      "MSP_D20": -12.093737609736898
-    }
-  },
-  "fast_action": {
-    "MSP_MARKET": 68.44109032315102,
-    "MSP_VOL": 46.397987582958685,
-    "MSP_CREDIT_CONTROL": 23.29293366518775,
-    "CLEAN3F_VOTE_PCT": 0.0,
-    "CLEAN3F_STRESS": false,
-    "CLEAN3F_R6_R7_COUNT": 0,
-    "FAST_SENTINEL_65_70": "NO ALERT",
-    "SENTINEL_70_75": "NO STRESS",
-    "EQ_MA200_GAP_PCT": -0.3053830055629314,
-    "EQ_DRAWDOWN_PCT": -5.804876630200284,
-    "EQ_RET_5D_PCT": 5.22415264505387,
-    "EQ_RET_20D_PCT": 1.6025206811183246,
-    "D200": "RISK OFF",
-    "MODE": "NORMAL MODE",
-    "VIX_RAW": 17.0,
-    "BAA10Y_RAW": 1.57,
-    "AAA10Y_RAW": 1.09,
-    "BAA_DATE": "2026-12-18",
-    "AAA_DATE": "2026-12-18"
-  },
-  "risk_pressure": {
-    "score": 57.28799708845589,
-    "classification": "ERHÖHT",
-    "month_end_reference": {
-      "reference_date": "2026-11-30",
-      "score": 59.94463760772218,
-      "classification": "ERHÖHT",
-      "vp_source": "RECONSTRUCTED_BASE_V3_CURRENT_VINTAGE_REPLAY"
-    },
-    "delta_vs_month_end": -2.65664051926629,
-    "weights": {
-      "BASE_VP": 0.45,
-      "MSP_MARKET": 0.25,
-      "MSP_CREDIT_CONTROL": 0.2,
-      "MSP_VOL": 0.1
-    },
-    "method": "V6_DIAGNOSTIC_COMPOSITE",
-    "action_authority": "NONE",
-    "note": "Nur Diagnose; keine Crashwahrscheinlichkeit."
-  },
+  "base": null,
+  "fast_action": null,
+  "risk_pressure": null,
   "assets": {
     "boom_bust_image_url": "https://raw.githubusercontent.com/oliverdejong0-sys/IVY11_GRRM_V1_RUNTIME/7d4c4d630f264e24f4288e2f913aefdb78ec5ca0/docs/IVY11_GRRM_V1-Boom_Bust_7_Regime_V6_FINAL.png"
   },
-  "operating_mode": "NORMAL MODE",
-  "clean3f_vs_sentinel_70_75": "ÜBEREINSTIMMUNG",
-  "source_checks": {
-    "SPY_return_overlap": {
-      "pairs": 12,
-      "max_abs_return_diff": 4.8371122551849055e-08,
-      "tolerance": 0.0005
-    },
-    "VIX_source": "Cboe VIX Index daily history (official)",
-    "VIX_overlap_gate": {
-      "pairs": 20,
-      "max_abs_diff": 0.0,
-      "tolerance": 0.02,
-      "last_overlap_date": "2026-10-01",
-      "frozen_vix_last_true_observation": "2026-10-01",
-      "excluded_carried_state_date": "2026-10-02"
-    },
-    "VIX_frozen_information_boundary": "2026-10-01 true observation; 2026-10-02 anchor row was carried state",
-    "VIX_url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-    "BAA_source": "FRED BAA10Y",
-    "AAA_source": "FRED AAA10Y",
-    "VIX_sha256": "22b5c71763c0b6041999d890933e04fa9b3765d39f158c2f6a7bcf3ade7d47ad",
-    "BAA_sha256": "3ccd561252c03cbc0f4aca8ffc8e337ac953e7bc2802a6bd9c2ae9e0e67f78d1",
-    "AAA_sha256": "b8f2fa079bdc7ff4655f03554603b88ded26a4bb559c2dd55a3570e060e72a5d",
-    "BASE_macro": [
-      {
-        "series": "NFCI",
-        "provider": "FRED_OFFICIAL_API",
-        "frequency_policy": "DAILY",
-        "rows": 2919,
-        "first": "1971-01-08",
-        "last": "2026-12-11",
-        "raw_sha256": "d6a64d6561e5843d6d37651e6ff7838dd73af1eeab7a01db01b541e7a89916cc",
-        "full_history_count": 2919
-      },
-      {
-        "series": "T10Y3M",
-        "provider": "FRED_OFFICIAL_API",
-        "frequency_policy": "DAILY",
-        "rows": 11244,
-        "first": "1982-01-04",
-        "last": "2026-12-21",
-        "raw_sha256": "163fdaf0bd31c4e0bcce11c984ffc249cc819f27de2db91562ed06a5e4f61ede",
-        "full_history_count": 11731
-      },
-      {
-        "series": "SAHMREALTIME",
-        "provider": "FRED_OFFICIAL_API",
-        "frequency_policy": "MONTHLY_REFERENCE_DATE",
-        "rows": 803,
-        "first": "1959-12-01",
-        "last": "2026-11-01",
-        "raw_sha256": "6c8f7ababf5fa9cd3cd1c5887bbe19d682bbacf68b261f0fad7fdce8b9046886",
-        "full_history_count": 804
-      },
-      {
-        "series": "CAPE",
-        "provider": "SHILLERDATA_OFFICIAL",
-        "raw_sha256": "fff204626299078fb5ddfa31272739579de493f8e8a68efdf2ebcdc33578f447"
-      },
-      {
-        "series": "CREDIT_GAP",
-        "provider": "BIS_OFFICIAL_SDMX",
-        "raw_sha256": "1ca07e9448df917a6ec6e3be53eed7422505b17412d191406dc4844f43096ff6"
-      },
-      {
-        "series": "DSR",
-        "provider": "BIS_OFFICIAL_SDMX",
-        "raw_sha256": "821f3a3386928089e396672830d8fab5470a82fb1bae0290e274a23812779b74"
-      }
-    ],
-    "BASE_source_dates": {
-      "NFCI": {
-        "observation_date": "2026-12-11",
-        "eligible_date": "2026-12-16",
-        "age_days": 10
-      },
-      "T10Y3M": {
-        "observation_date": "2026-12-21",
-        "eligible_date": "2026-12-21",
-        "age_days": 0
-      },
-      "SAHM": {
-        "observation_date": "2026-11-01",
-        "eligible_date": "2026-12-06",
-        "age_days": 50
-      },
-      "CAPE": {
-        "observation_date": "2026-10-31",
-        "eligible_date": "2026-12-05",
-        "age_days": 51
-      },
-      "CREDIT_GAP": {
-        "observation_date": "2026-06-30",
-        "eligible_date": "2026-10-28",
-        "age_days": 174
-      },
-      "DSR": {
-        "observation_date": "2026-06-30",
-        "eligible_date": "2026-10-28",
-        "age_days": 174
-      }
-    },
-    "BASE_VIX": "Cboe daily actual observations; native percentile since 1990",
-    "history_policy": "Current-vintage retrospective replay; no historical PIT or original production parity claim"
-  }
+  "error": "RuntimeError: Cannot form complete replay path to target",
+  "operating_mode": "DATA_BLOCKED"
 }
